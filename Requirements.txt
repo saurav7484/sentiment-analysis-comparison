@@ -1,0 +1,7 @@
+transformers
+vaderSentiment
+textblob
+spacy
+spacytextblob
+torch
+pandas
